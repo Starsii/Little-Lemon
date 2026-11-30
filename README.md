@@ -16,3 +16,8 @@ Little Lemon is a website I made for a family-owned Mediterranean restaurant in 
 <img width="867" height="440" alt="Screenshot 2026-11-29 at 9 46 53 PM" src="https://github.com/user-attachments/assets/f13e224b-4087-470b-a06d-405c9273cd5c" />
 <img width="872" height="607" alt="Screenshot 2026-11-29 at 9 46 41 PM" src="https://github.com/user-attachments/assets/19271cf3-a836-4ef2-88be-9f7ca69d619b" />
 
+
+Website Walkthrough: https://youtu.be/nFihQ_WZwGo?si=6Z-0ZIc8TlIkge1J
+
+
+
