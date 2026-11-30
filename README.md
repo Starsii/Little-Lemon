@@ -1,70 +1,18 @@
-# Getting Started with Create React App
+# Little Lemon Restaurant Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Overview
+Little Lemon is a website I made for a family-owned Mediterranean restaurant in Chicago using React, JavaScript, HTML, and CSS. People can look through the menu, order food, and book a table on the `#reservations` page. I split the site into components like `Header`, `Nav`, `Main`, and `Footer` so everything stays organized and works well on different screen sizes.
 
-## Available Scripts
+## How I Made It
+* **Setup:** I started with Create React App and planned out the main components for the navbar, header, menu/reservations section, and footer.
+* **Design & Coding:** I built the layout with JSX and styled it using CSS, adding the Little Lemon branding, food pictures, and a "Reserve a Table" button.
+* **Features & Testing:** I connected the menu and `#reservations` section so users can interact with the page, then tested it locally on `localhost:3000`.
 
-In the project directory, you can run:
+## Bugs I Fixed
+* **Missing Packages (`react-scripts: command not found`):** At first `npm start` wouldn't run because `node_modules` wasn't installed yet, so I ran `npm install` to get the server working.
+* **Header Image & Typo:** In `Header.js`, the image pointed to a `.png` instead of `restauranfood.jpg` and had a spelling error in the description, so I fixed both and changed `<Header>` to `<header>`.
+* **Link Warnings:** React showed accessibility warnings for empty `<a>` links in `Nav.js` and `Footer.js` plus an unused import, which I cleaned up so the code ran cleaner.
 
-### `npm start`
+<img width="867" height="440" alt="Screenshot 2026-11-29 at 9 46 53 PM" src="https://github.com/user-attachments/assets/f13e224b-4087-470b-a06d-405c9273cd5c" />
+<img width="872" height="607" alt="Screenshot 2026-11-29 at 9 46 41 PM" src="https://github.com/user-attachments/assets/19271cf3-a836-4ef2-88be-9f7ca69d619b" />
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
